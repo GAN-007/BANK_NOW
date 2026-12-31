@@ -7,8 +7,12 @@
     "npm": ">=11.0.0"
   },
   "overrides": {
-    "@hono/node-server": "1.19.13",
-    "postcss": "8.5.10"
+    "@hono/node-server": "1.19.18",
+    "postcss": "8.5.35",
+    "effect": "3.22.6",
+    "mysql2": "3.25.0",
+    "cross-spawn": "7.1.1",
+    "vite": "8.1.7"
   },
   "scripts": {
     "dev": "next dev",
@@ -30,10 +34,10 @@
   },
   "dependencies": {
     "@node-rs/argon2": "^2.0.2",
-    "@prisma/adapter-pg": "^7.8.0",
-    "@prisma/client": "^7.8.0",
+    "@prisma/adapter-pg": "7.10.1",
+    "@prisma/client": "7.10.1",
     "lucide-react": "^1.25.0",
-    "next": "^16.2.10",
+    "next": "16.5.3",
     "otpauth": "^9.5.1",
     "pg": "^8.22.0",
     "qrcode": "^1.5.4",
@@ -52,7 +56,7 @@
     "dotenv": "^17.4.2",
     "eslint": "^9.39.5",
     "eslint-config-next": "^16.2.10",
-    "prisma": "^7.8.0",
+    "prisma": "7.10.1",
     "tsx": "^4.21.0",
     "typescript": "^6.0.3",
     "typescript-eslint": "^8.64.0",
