@@ -25,3 +25,8 @@ prisma/*.db-*
 *.pem
 *.key
 *.crt
+
+# Synthetic risk laboratory local environment
+__pycache__/
+.venv/
+.pytest_cache/

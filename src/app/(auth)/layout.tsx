@@ -14,6 +14,7 @@ export default function AuthenticationLayout({
           </span>
         </Link>
         {children}
+        <p><Link href="/risk-lab">Explore the synthetic risk laboratory (demo only)</Link></p>
       </section>
       <aside className="auth-layout__aside">
         <div>
