@@ -17,6 +17,22 @@ It is an engineering foundation, **not a licensed bank or a production payment s
 
 Architecture and data-flow details are in [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md). The complete current-repository and branch audit is in [docs/REPOSITORY_AUDIT.md](docs/REPOSITORY_AUDIT.md), and the accounting, product-parity, Kenyan-rail, user-permission and market gap analysis is in [docs/BANKING_PRODUCT_GAP_ANALYSIS.md](docs/BANKING_PRODUCT_GAP_ANALYSIS.md); the original source-repository assessment is in [docs/REFERENCE_REPOSITORY_AUDIT.md](docs/REFERENCE_REPOSITORY_AUDIT.md).
 
+## Synthetic Risk Laboratory (portfolio demonstration)
+
+Open [`/risk-lab`](http://localhost:3000/risk-lab) without signing in, or retrieve the read-only [JSON evidence](http://localhost:3000/api/risk-lab). The isolated lab compares calibrated logistic regression and gradient boosting for synthetic credit delinquency and fraud events; actual chronological training, independent calibration and policy validation, frozen test evaluation, feature sensitivities, shift monitoring and human-review recommendations are documented in the [model card](risk_lab/MODEL_CARD.md).
+
+All observations are generated, not customer data. There is no live scoring, automated decision, payment integration or ledger write. The demonstration is not a claim of real-world model or banking performance. Reproduce the run and its checks with:
+
+```bash
+python -m venv .venv
+source .venv/bin/activate
+pip install -r risk_lab/requirements.txt
+python -m risk_lab.pipeline --verify
+python -m unittest risk_lab.test_pipeline
+```
+
+The existing app build uses the checked-in metrics artifact and does not need a Python runtime or any paid service. If no authorized live deployment is configured, local release verification is supported by the commands below.
+
 ## Run locally
 
 Requirements: Node 24+, npm 11+, and PostgreSQL 17+ (or Docker).
